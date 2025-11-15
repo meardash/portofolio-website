@@ -6,7 +6,7 @@
 
 body {
     background-color: var(--maincolor);
-    min-height: 900vh;
+    min-height: auto;
     
 }
 

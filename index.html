@@ -69,16 +69,14 @@
               Information Technology Student at <span
                 class="fw-bold color-acsent">President University</span>
             </p>
-            <button class="btn btn-custom1">Let's Talk <i
-                class="fa-solid fa-arrow-right"></i></button>
-
+            <button class="btn btn-custom1" onclick="location.href='#contact'">Let's Talk <i class="fa-solid fa-arrow-right"></i></button>
             <div class="social-icon position-absolute bottom-0">
               <i class="fa-brands fa-linkedin fa-lg"></i>
               <i class="fa-brands fa-github fa-lg"></i>
               <i class="fa-brands fa-youtube fa-lg"></i>
               <i class="fa-brands fa-instagram fa-lg"></i>
               <br>
-              <a href="#" class="fw-bold text-decoration-none cv">Download <span
+              <a href="CV_ardi.pdf" class="fw-bold text-decoration-none cv">Download <span
                   class="color-acsent">Curriculum Vitae</span></a>
             </div>
           </div>
@@ -243,6 +241,44 @@
     </section>
 
     <!-- end of portofolio -->
+
+    <!-- ------ let's talk ----------- -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h1 class="text-center fw-bold text-light">Contact Me</h1>
+      <hr>
+
+      <div class="row justify-content-center mt-4">
+        <div class="col-md-6">
+          <form action="https://formspree.io/f/mnnldwrd" method="POST">
+
+            <div class="mb-3">
+              <label class="text-light">Your Name</label>
+              <input type="text" name="name" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="text-light">Email</label>
+              <input type="email" name="email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="text-light">Message</label>
+              <textarea name="message" class="form-control" rows="5" required></textarea>
+            </div>
+
+            <button class="btn btn-custom1 w-100" type="submit">
+              Send Message <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+     <!-- ---------- end talk -------------- -->
 
     <!-- footer -->
 
